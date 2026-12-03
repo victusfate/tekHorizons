@@ -197,19 +197,6 @@ header.masthead .intro-text .intro-heading {
   text-transform: none;
 }
 
-.template-card {
-  border: 0;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
-}
-.template-card .card-body {
-  padding: 2rem;
-}
-.template-card ul {
-  padding-left: 1.25rem;
-  margin-bottom: 1.5rem;
-  line-height: 1.75;
-}
-
 #portfolio .portfolio-item {
   right: 0;
   margin: 0 0 15px;
